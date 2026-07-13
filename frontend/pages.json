@@ -1,0 +1,297 @@
+{
+  "pages": [
+    {
+      "path": "pages/login/index",
+      "style": {
+        "navigationBarTitleText": "登录",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/dashboard/index",
+      "style": {
+        "navigationBarTitleText": "门店看板",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/members/list",
+      "style": {
+        "navigationBarTitleText": "会员管理",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/members/edit",
+      "style": {
+        "navigationBarTitleText": "新增/编辑会员",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/members/recharge",
+      "style": {
+        "navigationBarTitleText": "会员充值",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/members/assets",
+      "style": {
+        "navigationBarTitleText": "会员资产",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/members/levels",
+      "style": {
+        "navigationBarTitleText": "会员等级",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/members/level_edit",
+      "style": {
+        "navigationBarTitleText": "新增/编辑等级",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/services/list",
+      "style": {
+        "navigationBarTitleText": "项目管理",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/services/edit",
+      "style": {
+        "navigationBarTitleText": "新增/编辑项目",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/services/materials",
+      "style": {
+        "navigationBarTitleText": "项目耗材配置",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/technicians/list",
+      "style": {
+        "navigationBarTitleText": "技师管理",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/technicians/edit",
+      "style": {
+        "navigationBarTitleText": "新增/编辑技师",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/appointments/list",
+      "style": {
+        "navigationBarTitleText": "预约管理",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/appointments/create",
+      "style": {
+        "navigationBarTitleText": "创建预约",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/appointments/detail",
+      "style": {
+        "navigationBarTitleText": "预约详情",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/orders/list",
+      "style": {
+        "navigationBarTitleText": "收银订单",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/orders/create",
+      "style": {
+        "navigationBarTitleText": "开单收银",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/orders/detail",
+      "style": {
+        "navigationBarTitleText": "订单详情",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/commissions/rules",
+      "style": {
+        "navigationBarTitleText": "提成规则",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/commissions/rule_edit",
+      "style": {
+        "navigationBarTitleText": "编辑提成规则",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/reports/technician_commissions",
+      "style": {
+        "navigationBarTitleText": "技师业绩/提成",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/ledger/list",
+      "style": {
+        "navigationBarTitleText": "台账",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/ledger/create",
+      "style": {
+        "navigationBarTitleText": "录入台账",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/shifts/index",
+      "style": {
+        "navigationBarTitleText": "日结/交班",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/inventory/items",
+      "style": {
+        "navigationBarTitleText": "库存/耗材",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/inventory/item_create",
+      "style": {
+        "navigationBarTitleText": "新增物品",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/inventory/movements",
+      "style": {
+        "navigationBarTitleText": "库存流水",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/inventory/movement_create",
+      "style": {
+        "navigationBarTitleText": "出入库/盘点",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/styles/index",
+      "style": {
+        "navigationBarTitleText": "款式库",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/styles/edit",
+      "style": {
+        "navigationBarTitleText": "新增/编辑款式",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/styles/detail",
+      "style": {
+        "navigationBarTitleText": "款式详情",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/settings/store",
+      "style": {
+        "navigationBarTitleText": "门店信息",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/settings/package_products",
+      "style": {
+        "navigationBarTitleText": "次卡/套餐商品",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/settings/package_product_edit",
+      "style": {
+        "navigationBarTitleText": "新增/编辑商品",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/settings/coupon_templates",
+      "style": {
+        "navigationBarTitleText": "卡券模板",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/settings/coupon_template_edit",
+      "style": {
+        "navigationBarTitleText": "新增/编辑模板",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/settings/rules",
+      "style": {
+        "navigationBarTitleText": "规则配置",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/settings/rbac",
+      "style": {
+        "navigationBarTitleText": "权限与角色",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/settings/rbac_role",
+      "style": {
+        "navigationBarTitleText": "配置角色权限",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/settings/operation_logs",
+      "style": {
+        "navigationBarTitleText": "操作日志",
+        "navigationStyle": "custom"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "VIP System",
+    "navigationBarBackgroundColor": "#FFFFFF",
+    "backgroundColor": "#F7F7FB"
+  }
+}

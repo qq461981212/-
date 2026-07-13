@@ -1,0 +1,90 @@
+package db
+
+import (
+	"gorm.io/gorm"
+
+	"vip-system/internal/models"
+)
+
+// AutoMigrateAll 开发期自动建表
+//
+// 说明：
+// - GORM 默认会使用复数表名 + snake_case 字段名，符合当前命名规范
+// - 复杂/生产环境建议切换到 migrate 工具（SQL/版本化迁移）
+func AutoMigrateAll(db *gorm.DB) error {
+	return db.AutoMigrate(
+		&models.Role{},
+		&models.User{},
+		&models.MemberLevel{},
+		&models.Member{},
+		&models.ServiceCategory{},
+		&models.ServiceItem{},
+		&models.Technician{},
+		&models.Appointment{},
+		&models.AppointmentItem{},
+		&models.ServiceRecord{},
+		&models.ServiceRecordItem{},
+		&models.ServiceRecordImage{},
+		&models.Order{},
+		&models.OrderItem{},
+		&models.OrderPayment{},
+		&models.OrderRefund{},
+		&models.OrderProductItem{},
+		&models.CommissionRule{},
+		&models.CommissionRuleTier{},
+		&models.LedgerCategory{},
+		&models.LedgerEntry{},
+		&models.CashShift{},
+		&models.InventoryItem{},
+		&models.InventoryMovement{},
+		&models.InventorySupplier{},
+		&models.PurchaseOrder{},
+		&models.PurchaseOrderItem{},
+		&models.PayrollPeriod{},
+		&models.PayrollItem{},
+		&models.ServiceItemMaterial{},
+		&models.StyleCategory{},
+		&models.Style{},
+		&models.StyleImage{},
+		&models.StyleTag{},
+		&models.StyleTagRelation{},
+		&models.Store{},
+		&models.SystemSetting{},
+		&models.Permission{},
+		&models.RolePermission{},
+		&models.OperationLog{},
+		&models.AuditLog{},
+		&models.NotificationChannel{},
+		&models.NotificationOutbox{},
+		&models.Employee{},
+		&models.CustomerTag{},
+		&models.MemberTagRelation{},
+		&models.MemberSegment{},
+		&models.CareConfig{},
+		&models.MemberInvite{},
+		&models.InviteRecord{},
+		&models.Review{},
+		&models.MemberWallet{},
+		&models.WalletTransaction{},
+		&models.RechargeOrder{},
+		&models.RechargeCampaign{},
+		&models.RechargeCampaignTier{},
+		&models.MarketingCampaign{},
+		&models.CampaignCustomer{},
+		&models.MemberPoints{},
+		&models.PointsTransaction{},
+		&models.PackageProduct{},
+		&models.MemberPackage{},
+		&models.PackageConsumeRecord{},
+		&models.PackageOrder{},
+		&models.CouponTemplate{},
+		&models.MemberCoupon{},
+		&models.Stocktake{},
+		&models.StocktakeItem{},
+		&models.Workstation{},
+		&models.ShiftTemplate{},
+		&models.TechnicianSchedule{},
+		&models.TechnicianLeave{},
+		&models.PublicAuthCode{},
+	)
+}

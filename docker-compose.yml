@@ -1,0 +1,63 @@
+services:
+  mysql:
+    image: mysql:8.4
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:?set MYSQL_ROOT_PASSWORD}
+      MYSQL_DATABASE: vip_system
+      TZ: Asia/Shanghai
+    command:
+      - --character-set-server=utf8mb4
+      - --collation-server=utf8mb4_unicode_ci
+    volumes:
+      - mysql_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h 127.0.0.1 -uroot -p$${MYSQL_ROOT_PASSWORD} --silent"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  backend:
+    build:
+      context: ./backend
+    depends_on:
+      mysql:
+        condition: service_healthy
+    environment:
+      APP_ENV: prod
+      GIN_MODE: release
+      DB_DRIVER: mysql
+      MYSQL_DSN: root:${MYSQL_ROOT_PASSWORD}@tcp(mysql:3306)/vip_system?charset=utf8mb4&parseTime=True&loc=Local&collation=utf8mb4_unicode_ci
+      HTTP_ADDR: :8080
+      JWT_SECRET: ${JWT_SECRET:?set JWT_SECRET}
+      INIT_ADMIN_USERNAME: ${INIT_ADMIN_USERNAME:-admin}
+      INIT_ADMIN_PASSWORD: ${INIT_ADMIN_PASSWORD:?set INIT_ADMIN_PASSWORD}
+      DB_AUTO_MIGRATE: "false"
+      DB_RUN_MIGRATIONS: ${DB_RUN_MIGRATIONS:-false}
+      ALLOW_SQLITE_FALLBACK: "false"
+      INVENTORY_AUTO_DEDUCT: ${INVENTORY_AUTO_DEDUCT:-false}
+      UPLOAD_DIR: /app/uploads
+      UPLOAD_MAX_MB: ${UPLOAD_MAX_MB:-5}
+      TRUSTED_PROXIES: ${TRUSTED_PROXIES:-172.16.0.0/12}
+      PUBLIC_AUTH_DEBUG: "false"
+      TZ: Asia/Shanghai
+    volumes:
+      - uploads:/app/uploads
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:8080/healthz"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+
+  web-admin:
+    build:
+      context: ./web-admin
+    depends_on:
+      - backend
+    ports:
+      - "${WEB_PORT:-8088}:80"
+    restart: unless-stopped
+
+volumes:
+  mysql_data:
+  uploads:

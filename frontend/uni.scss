@@ -1,0 +1,37 @@
+/* 全局主题：美甲行业偏“温柔、干净、有质感” */
+
+/* 主色（可后续统一替换为品牌色） */
+$brand: #ff4d8d;
+$brand-2: #8a6cff;
+$bg: #f7f7fb;
+$text: #1f1f2e;
+$muted: #7a7a8c;
+
+/* 圆角/阴影（卡片化） */
+$radius-lg: 20rpx;
+$radius-md: 16rpx;
+$shadow: 0 12rpx 36rpx rgba(31, 31, 46, 0.08);
+
+/* 通用类 */
+.page {
+  min-height: 100vh;
+  background: $bg;
+  color: $text;
+}
+
+.hero-bg {
+  background: linear-gradient(135deg, rgba(255, 77, 141, 0.18), rgba(138, 108, 255, 0.18));
+}
+
+.card {
+  background: #fff;
+  border-radius: $radius-lg;
+  box-shadow: $shadow;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, $brand, $brand-2);
+  color: #fff;
+  border-radius: 999rpx;
+}
+

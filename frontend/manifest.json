@@ -1,0 +1,21 @@
+{
+  "name": "vip-system",
+  "appid": "__UNI__VIP_SYSTEM__",
+  "description": "美甲美睫会员管理平台（单店版）",
+  "versionName": "0.1.0",
+  "versionCode": "100",
+  "transformPx": false,
+  "h5": {
+    "title": "VIP System",
+    "router": {
+      "mode": "hash"
+    }
+  },
+  "mp-weixin": {
+    "appid": "",
+    "setting": {
+      "urlCheck": false
+    }
+  }
+}
+
